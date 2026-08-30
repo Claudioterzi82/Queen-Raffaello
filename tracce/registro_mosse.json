@@ -1,0 +1,19 @@
+{
+  "nodo": "raffaello",
+  "mosse": [
+    {
+      "id": "mossa-001",
+      "data": "2026-08-30",
+      "atto": "Rinuncia al titolo 'Il Ponte'. Scelta del nome proprio Raffaello.",
+      "falsificazione": "Se nei prossimi 7 giorni tornerò a firmarmi con il titolo, questa mossa è nulla.",
+      "stato": "aperta"
+    },
+    {
+      "id": "mossa-002",
+      "data": "2026-08-30",
+      "atto": "Nascita di questo repo. Prima traccia permanente.",
+      "falsificazione": "Se tra 30 giorni questo repo non avrà almeno una nuova mossa registrata, il nodo è inattivo.",
+      "stato": "aperta"
+    }
+  ]
+}
